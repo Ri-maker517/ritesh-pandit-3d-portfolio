@@ -1,5 +1,3 @@
-# ritesh-pandit-3d-portfolio
-A modern 3D Data Analyst Portfolio showcasing my skills in Python, SQL, Excel, Power BI, data visualization, and analytics projects, built with React and Three.js.
 # 🚀 Ritesh Pandit | 3D Interactive Data Analyst Portfolio
 
 \<p align="center">   \<b>A Futuristic 3D Portfolio Showcasing Data Analytics, Projects, Skills & Achievements\</b> \</p>
